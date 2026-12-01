@@ -121,7 +121,7 @@ def draw_intro(img, quiz, t):
     text_center(d, 832, cat, f, BG)
     text_center(d, 980, "CAN YOU GET", font("black", 104), WHITE)
     text_center(d, 1100, "ALL 3?", font("black", 150), ACCENT, glitch=7)
-    text_center(d, 1310, "Count your points!", font("sans", 48), GREY)
+    text_center(d, 1310, "Keep score!", font("sans", 48), GREY)
 
 
 def draw_question(img, quiz, qi, t, reveal_t=None):
