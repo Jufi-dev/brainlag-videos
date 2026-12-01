@@ -1,0 +1,86 @@
+[
+  {
+    "id": "01-geography",
+    "category": "Geography",
+    "questions": [
+      {"q": "What is the capital of Australia?", "options": ["Sydney", "Canberra", "Melbourne", "Perth"], "answer": 1,
+       "explain": "Canberra was built as a compromise between rivals Sydney and Melbourne."},
+      {"q": "Which country has the most time zones?", "options": ["Russia", "USA", "France", "China"], "answer": 2,
+       "explain": "Thanks to its overseas territories, France spans 12 time zones."},
+      {"q": "What is the longest river in Europe?", "options": ["Danube", "Rhine", "Dnieper", "Volga"], "answer": 3,
+       "explain": "The Volga flows about 3,500 km through Russia."}
+    ]
+  },
+  {
+    "id": "02-science",
+    "category": "Science",
+    "questions": [
+      {"q": "Which gas do plants take in from the air?", "options": ["Oxygen", "Carbon dioxide", "Nitrogen", "Helium"], "answer": 1,
+       "explain": "Plants use CO2 and sunlight to make sugar - and release oxygen."},
+      {"q": "How many bones does an adult human have?", "options": ["186", "226", "206", "256"], "answer": 2,
+       "explain": "Babies have around 300 - many fuse together as we grow."},
+      {"q": "Which element has the symbol \"Pb\"?", "options": ["Platinum", "Phosphorus", "Palladium", "Lead"], "answer": 3,
+       "explain": "Pb comes from \"plumbum\", the Latin word for lead."}
+    ]
+  },
+  {
+    "id": "03-logic",
+    "category": "Logic",
+    "questions": [
+      {"q": "A farmer has 17 sheep. All but 9 run away. How many are left?", "options": ["8", "9", "17", "0"], "answer": 1,
+       "explain": "\"All but 9\" means 9 stayed."},
+      {"q": "What comes next? 2, 6, 12, 20, 30, ...", "options": ["40", "36", "42", "44"], "answer": 2,
+       "explain": "The gaps grow by 2: +4, +6, +8, +10, +12."},
+      {"q": "A bat and a ball cost $1.10. The bat costs $1 more than the ball. What does the ball cost?", "options": ["10 cents", "5 cents", "1 cent", "15 cents"], "answer": 1,
+       "explain": "Ball 5 cents + bat $1.05 = $1.10."}
+    ]
+  },
+  {
+    "id": "04-history",
+    "category": "History",
+    "questions": [
+      {"q": "Which ship sank in 1912 after hitting an iceberg?", "options": ["Lusitania", "Titanic", "Britannic", "Bismarck"], "answer": 1,
+       "explain": "The Titanic sank on its very first voyage."},
+      {"q": "In which year did the Berlin Wall fall?", "options": ["1987", "1991", "1990", "1989"], "answer": 3,
+       "explain": "The wall opened on November 9, 1989."},
+      {"q": "Who was the first Roman emperor?", "options": ["Julius Caesar", "Augustus", "Nero", "Caligula"], "answer": 1,
+       "explain": "Caesar was dictator, never emperor. Augustus took power in 27 BC."}
+    ]
+  },
+  {
+    "id": "05-animals",
+    "category": "Animals",
+    "questions": [
+      {"q": "What is the largest animal alive today?", "options": ["African elephant", "Whale shark", "Blue whale", "Giraffe"], "answer": 2,
+       "explain": "Blue whales can reach around 30 meters in length."},
+      {"q": "How many hearts does an octopus have?", "options": ["1", "2", "3", "8"], "answer": 2,
+       "explain": "Two pump blood to the gills, one to the rest of the body."},
+      {"q": "Which mammal has the longest pregnancy?", "options": ["Giraffe", "Elephant", "Rhino", "Blue whale"], "answer": 1,
+       "explain": "Elephants carry their babies for about 22 months."}
+    ]
+  },
+  {
+    "id": "06-space",
+    "category": "Space",
+    "questions": [
+      {"q": "Which planet is known as the Red Planet?", "options": ["Venus", "Jupiter", "Mars", "Mercury"], "answer": 2,
+       "explain": "Iron oxide - rust - gives Mars its red color."},
+      {"q": "Which planet has the most known moons?", "options": ["Jupiter", "Saturn", "Uranus", "Neptune"], "answer": 1,
+       "explain": "Saturn has well over 200 confirmed moons."},
+      {"q": "How long does sunlight take to reach Earth?", "options": ["8 seconds", "1 minute", "8 minutes", "8 hours"], "answer": 2,
+       "explain": "About 8 minutes and 20 seconds for 150 million km."}
+    ]
+  },
+  {
+    "id": "07-math",
+    "category": "Math",
+    "questions": [
+      {"q": "What is 15% of 200?", "options": ["15", "25", "30", "35"], "answer": 2,
+       "explain": "10% is 20, 5% is 10 - together 30."},
+      {"q": "How many minutes are in one week?", "options": ["1,440", "8,640", "7,200", "10,080"], "answer": 3,
+       "explain": "60 x 24 x 7 = 10,080."},
+      {"q": "5 machines make 5 widgets in 5 minutes. How long do 100 machines need for 100 widgets?", "options": ["100 minutes", "20 minutes", "5 minutes", "1 minute"], "answer": 2,
+       "explain": "Each machine makes 1 widget in 5 minutes - no matter how many machines."}
+    ]
+  }
+]

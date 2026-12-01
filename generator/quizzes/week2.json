@@ -1,0 +1,86 @@
+[
+  {
+    "id": "08-human-body",
+    "category": "Human Body",
+    "questions": [
+      {"q": "What is the largest organ of the human body?", "options": ["Liver", "Skin", "Brain", "Lungs"], "answer": 1,
+       "explain": "Your skin covers about 2 square meters in adults."},
+      {"q": "Which blood type is the universal donor?", "options": ["O negative", "AB positive", "A negative", "B positive"], "answer": 0,
+       "explain": "O negative blood can be given to almost anyone in an emergency."},
+      {"q": "About how many times does your heart beat per day?", "options": ["10,000", "1 million", "100,000", "500,000"], "answer": 2,
+       "explain": "About 70 beats a minute x 1,440 minutes = roughly 100,000."}
+    ]
+  },
+  {
+    "id": "09-riddles",
+    "category": "Riddles",
+    "questions": [
+      {"q": "What has keys but can't open locks?", "options": ["A door", "A map", "A piano", "A car"], "answer": 2,
+       "explain": "A piano has 88 keys - and opens zero locks."},
+      {"q": "The more you take, the more you leave behind. What are they?", "options": ["Footsteps", "Time", "Memories", "Money"], "answer": 0,
+       "explain": "Every step you take leaves a footstep behind."},
+      {"q": "Mary's father has 5 daughters: Nana, Nene, Nini, Nono... What is the 5th daughter's name?", "options": ["Nunu", "Nina", "Nanu", "Mary"], "answer": 3,
+       "explain": "Read it again: it's Mary's father!"}
+    ]
+  },
+  {
+    "id": "10-geography",
+    "category": "Geography",
+    "questions": [
+      {"q": "What is the smallest country in the world?", "options": ["Monaco", "Vatican City", "San Marino", "Malta"], "answer": 1,
+       "explain": "Vatican City is less than half a square kilometer."},
+      {"q": "Which continent has the most countries?", "options": ["Asia", "Europe", "Africa", "South America"], "answer": 2,
+       "explain": "Africa has 54 countries."},
+      {"q": "Which country has the most lakes?", "options": ["Russia", "USA", "Finland", "Canada"], "answer": 3,
+       "explain": "Canada has more lakes than any other country on Earth."}
+    ]
+  },
+  {
+    "id": "11-inventions",
+    "category": "Inventions",
+    "questions": [
+      {"q": "Who got the first patent for the telephone?", "options": ["Thomas Edison", "Nikola Tesla", "Guglielmo Marconi", "Alexander Graham Bell"], "answer": 3,
+       "explain": "Bell received the telephone patent in 1876."},
+      {"q": "Which country invented paper?", "options": ["China", "Egypt", "Greece", "India"], "answer": 0,
+       "explain": "Paper was invented in China about 2,000 years ago."},
+      {"q": "In which year was the first YouTube video uploaded?", "options": ["2003", "2007", "2005", "2008"], "answer": 2,
+       "explain": "\"Me at the zoo\" went up in April 2005."}
+    ]
+  },
+  {
+    "id": "12-food",
+    "category": "Food",
+    "questions": [
+      {"q": "Which country does sushi come from?", "options": ["China", "Japan", "Korea", "Thailand"], "answer": 1,
+       "explain": "Sushi as we know it comes from Japan."},
+      {"q": "Which fruit has its seeds on the outside?", "options": ["Kiwi", "Raspberry", "Blueberry", "Strawberry"], "answer": 3,
+       "explain": "A strawberry has around 200 seeds on its skin."},
+      {"q": "Which spice is the most expensive by weight?", "options": ["Vanilla", "Cardamom", "Saffron", "Cinnamon"], "answer": 2,
+       "explain": "Saffron threads are picked from crocus flowers by hand."}
+    ]
+  },
+  {
+    "id": "13-ocean",
+    "category": "Ocean",
+    "questions": [
+      {"q": "Which is the largest ocean on Earth?", "options": ["Atlantic", "Indian", "Arctic", "Pacific"], "answer": 3,
+       "explain": "The Pacific is bigger than all land on Earth combined."},
+      {"q": "Where is the deepest point in the ocean?", "options": ["Puerto Rico Trench", "Mariana Trench", "Java Trench", "Tonga Trench"], "answer": 1,
+       "explain": "The Mariana Trench is about 11 km deep."},
+      {"q": "How much of Earth's surface is covered by ocean?", "options": ["51%", "61%", "71%", "81%"], "answer": 2,
+       "explain": "About 71% of the planet is ocean."}
+    ]
+  },
+  {
+    "id": "14-words",
+    "category": "Words",
+    "questions": [
+      {"q": "Which language has the most native speakers?", "options": ["English", "Spanish", "Mandarin Chinese", "Hindi"], "answer": 2,
+       "explain": "Mandarin Chinese has over 900 million native speakers."},
+      {"q": "Which letter is used most often in English?", "options": ["A", "E", "T", "S"], "answer": 1,
+       "explain": "E is the most common letter in English texts."},
+      {"q": "What do you call a word that reads the same backwards?", "options": ["Palindrome", "Anagram", "Acronym", "Homonym"], "answer": 0,
+       "explain": "Like \"level\", \"racecar\" or \"noon\"."}
+    ]
+  }
+]
