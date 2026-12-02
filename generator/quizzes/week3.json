@@ -1,0 +1,170 @@
+[
+  {
+    "id": "15-sports",
+    "category": "Sports",
+    "questions": [
+      {
+        "q": "How many rings are on the Olympic flag?",
+        "options": ["5", "6", "4", "7"],
+        "answer": 0,
+        "explain": "Pierre de Coubertin designed the five rings in 1913."
+      },
+      {
+        "q": "How long is a marathon?",
+        "options": ["38.5 km", "40 km", "45 km", "42.195 km"],
+        "answer": 3,
+        "explain": "The distance of 42.195 km became official in 1921."
+      },
+      {
+        "q": "Which country hosted the first modern Olympic Games in 1896?",
+        "options": ["France", "Greece", "UK", "USA"],
+        "answer": 1,
+        "explain": "The first modern Olympics were held in Athens."
+      }
+    ]
+  },
+  {
+    "id": "16-mythology",
+    "category": "Mythology",
+    "questions": [
+      {
+        "q": "In Greek mythology, who is the king of the gods?",
+        "options": ["Apollo", "Hades", "Zeus", "Ares"],
+        "answer": 2,
+        "explain": "Zeus ruled the gods from Mount Olympus."
+      },
+      {
+        "q": "In Norse mythology, what is the name of Thor's hammer?",
+        "options": ["Mjolnir", "Gungnir", "Excalibur", "Gram"],
+        "answer": 0,
+        "explain": "Mjolnir always comes back to Thor's hand after he throws it."
+      },
+      {
+        "q": "Which Greek hero killed the Minotaur?",
+        "options": ["Perseus", "Hercules", "Achilles", "Theseus"],
+        "answer": 3,
+        "explain": "Ariadne's thread helped Theseus find his way out of the labyrinth."
+      }
+    ]
+  },
+  {
+    "id": "17-art",
+    "category": "Art",
+    "questions": [
+      {
+        "q": "Who painted the Mona Lisa?",
+        "options": ["Michelangelo", "Leonardo da Vinci", "Raphael", "Van Gogh"],
+        "answer": 1,
+        "explain": "The Mona Lisa hangs in the Louvre in Paris."
+      },
+      {
+        "q": "Who painted the ceiling of the Sistine Chapel?",
+        "options": ["Raphael", "Donatello", "Michelangelo", "Titian"],
+        "answer": 2,
+        "explain": "Michelangelo painted it between 1508 and 1512."
+      },
+      {
+        "q": "Which art style did Pablo Picasso help create?",
+        "options": ["Cubism", "Impressionism", "Surrealism", "Pop Art"],
+        "answer": 0,
+        "explain": "Picasso developed Cubism with Georges Braque around 1907."
+      }
+    ]
+  },
+  {
+    "id": "18-weather",
+    "category": "Weather",
+    "questions": [
+      {
+        "q": "What is the calm center of a hurricane called?",
+        "options": ["Core", "Funnel", "Heart", "Eye"],
+        "answer": 3,
+        "explain": "The calm eye is surrounded by the eyewall with the strongest winds."
+      },
+      {
+        "q": "What does a barometer measure?",
+        "options": ["Air pressure", "Wind speed", "Humidity", "Rainfall"],
+        "answer": 0,
+        "explain": "Falling air pressure often means bad weather is on the way."
+      },
+      {
+        "q": "At what temperature are Celsius and Fahrenheit exactly the same?",
+        "options": ["0 degrees", "-32 degrees", "-40 degrees", "-273 degrees"],
+        "answer": 2,
+        "explain": "Minus 40 degrees is the same on both scales."
+      }
+    ]
+  },
+  {
+    "id": "19-technology",
+    "category": "Technology",
+    "questions": [
+      {
+        "q": "How many bits are in one byte?",
+        "options": ["4", "8", "10", "16"],
+        "answer": 1,
+        "explain": "One byte holds 8 bits – enough for 256 different values."
+      },
+      {
+        "q": "What does CPU stand for?",
+        "options": ["Computer Power Unit", "Core Program Utility", "Central Power Unit", "Central Processing Unit"],
+        "answer": 3,
+        "explain": "The CPU is often called the brain of the computer."
+      },
+      {
+        "q": "Who invented the World Wide Web?",
+        "options": ["Tim Berners-Lee", "Bill Gates", "Steve Jobs", "Vint Cerf"],
+        "answer": 0,
+        "explain": "He proposed the Web at CERN in 1989."
+      }
+    ]
+  },
+  {
+    "id": "20-music",
+    "category": "Music",
+    "questions": [
+      {
+        "q": "How many strings does a standard guitar have?",
+        "options": ["4", "5", "6", "7"],
+        "answer": 2,
+        "explain": "Standard tuning from low to high is E-A-D-G-B-E."
+      },
+      {
+        "q": "How many lines does a musical staff have?",
+        "options": ["4", "5", "6", "7"],
+        "answer": 1,
+        "explain": "Notes sit on the five lines and in the four spaces between them."
+      },
+      {
+        "q": "Which famous composer kept writing music after going deaf?",
+        "options": ["Mozart", "Bach", "Chopin", "Beethoven"],
+        "answer": 3,
+        "explain": "Beethoven wrote his Ninth Symphony while almost completely deaf."
+      }
+    ]
+  },
+  {
+    "id": "21-plants",
+    "category": "Plants",
+    "questions": [
+      {
+        "q": "What do bees collect from flowers to make honey?",
+        "options": ["Nectar", "Pollen", "Sap", "Dew"],
+        "answer": 0,
+        "explain": "Bees turn sugary nectar into honey and store it in the hive."
+      },
+      {
+        "q": "What is the tallest type of tree in the world?",
+        "options": ["Giant sequoia", "Douglas fir", "Coast redwood", "Eucalyptus"],
+        "answer": 2,
+        "explain": "The tallest known coast redwood is over 115 meters tall."
+      },
+      {
+        "q": "Which of these is a true berry in botany?",
+        "options": ["Strawberry", "Banana", "Raspberry", "Cherry"],
+        "answer": 1,
+        "explain": "Bananas are botanical berries – strawberries are not."
+      }
+    ]
+  }
+]
