@@ -1,0 +1,170 @@
+[
+  {
+    "id": "22-dinosaurs",
+    "category": "Dinosaurs",
+    "questions": [
+      {
+        "q": "Which dinosaur's name means \"tyrant lizard king\"?",
+        "options": ["Velociraptor", "Triceratops", "Tyrannosaurus rex", "Stegosaurus"],
+        "answer": 2,
+        "explain": "Tyrannosaurus means \"tyrant lizard\" and rex is Latin for \"king\"."
+      },
+      {
+        "q": "About how long ago did the non-bird dinosaurs die out?",
+        "options": ["6.6 million years", "66 million years", "250 million years", "660 million years"],
+        "answer": 1,
+        "explain": "An asteroid impact about 66 million years ago ended their reign."
+      },
+      {
+        "q": "Which modern animals are actually living dinosaurs?",
+        "options": ["Birds", "Lizards", "Crocodiles", "Sharks"],
+        "answer": 0,
+        "explain": "Birds evolved from small feathered dinosaurs – so they are dinosaurs."
+      }
+    ]
+  },
+  {
+    "id": "23-literature",
+    "category": "Literature",
+    "questions": [
+      {
+        "q": "Who wrote \"Romeo and Juliet\"?",
+        "options": ["Charles Dickens", "Jane Austen", "Mark Twain", "William Shakespeare"],
+        "answer": 3,
+        "explain": "Shakespeare wrote the tragedy in the 1590s."
+      },
+      {
+        "q": "In which city does Sherlock Holmes live?",
+        "options": ["London", "Edinburgh", "Paris", "New York"],
+        "answer": 0,
+        "explain": "Sherlock Holmes lives at 221B Baker Street in London."
+      },
+      {
+        "q": "Which novel begins with the line \"Call me Ishmael\"?",
+        "options": ["Treasure Island", "Moby-Dick", "Robinson Crusoe", "The Old Man and the Sea"],
+        "answer": 1,
+        "explain": "Herman Melville's Moby-Dick was published in 1851."
+      }
+    ]
+  },
+  {
+    "id": "24-insects",
+    "category": "Insects",
+    "questions": [
+      {
+        "q": "How many legs does an adult insect have?",
+        "options": ["6", "8", "4", "10"],
+        "answer": 0,
+        "explain": "Insects have six legs – spiders with eight are not insects."
+      },
+      {
+        "q": "What is a baby butterfly called?",
+        "options": ["Nymph", "Pupa", "Caterpillar", "Grub"],
+        "answer": 2,
+        "explain": "The caterpillar is the larva that later turns into a butterfly."
+      },
+      {
+        "q": "How many eyes does a honeybee have?",
+        "options": ["2", "3", "4", "5"],
+        "answer": 3,
+        "explain": "Two big compound eyes plus three small simple eyes on top of the head."
+      }
+    ]
+  },
+  {
+    "id": "25-christmas",
+    "category": "Christmas",
+    "questions": [
+      {
+        "q": "Under which plant do people traditionally kiss at Christmas?",
+        "options": ["Holly", "Mistletoe", "Ivy", "Pine"],
+        "answer": 1,
+        "explain": "Kissing under the mistletoe is an old Christmas tradition."
+      },
+      {
+        "q": "In \"The Twelve Days of Christmas\", what is the gift on the first day?",
+        "options": ["Two turtle doves", "Five gold rings", "Three French hens", "A partridge in a pear tree"],
+        "answer": 3,
+        "explain": "Every verse of the old carol ends with the partridge in a pear tree."
+      },
+      {
+        "q": "The poinsettia, a classic Christmas plant, is native to which country?",
+        "options": ["Brazil", "Spain", "Mexico", "Peru"],
+        "answer": 2,
+        "explain": "Poinsettias grow wild in Mexico and are named after Joel Poinsett."
+      }
+    ]
+  },
+  {
+    "id": "26-chemistry",
+    "category": "Chemistry",
+    "questions": [
+      {
+        "q": "What is the chemical formula for water?",
+        "options": ["CO2", "H2O", "O2", "NaCl"],
+        "answer": 1,
+        "explain": "Two hydrogen atoms and one oxygen atom make one water molecule."
+      },
+      {
+        "q": "Which gas makes up most of the air we breathe?",
+        "options": ["Oxygen", "Carbon dioxide", "Argon", "Nitrogen"],
+        "answer": 3,
+        "explain": "Nitrogen makes up about 78% of Earth's atmosphere."
+      },
+      {
+        "q": "Which metal is liquid at normal room temperature?",
+        "options": ["Mercury", "Gallium", "Lead", "Tin"],
+        "answer": 0,
+        "explain": "Mercury stays liquid down to about -39 degrees Celsius."
+      }
+    ]
+  },
+  {
+    "id": "27-transport",
+    "category": "Transport",
+    "questions": [
+      {
+        "q": "What is the area at the front of a plane where the pilots sit called?",
+        "options": ["Cabin", "Deck", "Cockpit", "Hull"],
+        "answer": 2,
+        "explain": "The pilots fly the plane from the cockpit."
+      },
+      {
+        "q": "Who made the first powered airplane flight in 1903?",
+        "options": ["Wright brothers", "Lumiere brothers", "Grimm brothers", "Montgolfier brothers"],
+        "answer": 0,
+        "explain": "Orville and Wilbur Wright flew at Kitty Hawk, North Carolina."
+      },
+      {
+        "q": "Where did the first public railway with steam locomotives open?",
+        "options": ["Germany", "USA", "France", "England"],
+        "answer": 3,
+        "explain": "The Stockton and Darlington Railway opened in 1825."
+      }
+    ]
+  },
+  {
+    "id": "28-landmarks",
+    "category": "Landmarks",
+    "questions": [
+      {
+        "q": "In which city is the Eiffel Tower?",
+        "options": ["London", "Paris", "Rome", "Madrid"],
+        "answer": 1,
+        "explain": "The Eiffel Tower was finished in 1889 for the World's Fair."
+      },
+      {
+        "q": "What is the Leaning Tower of Pisa?",
+        "options": ["A lighthouse", "A watchtower", "A bell tower", "A prison"],
+        "answer": 2,
+        "explain": "It is the bell tower of Pisa Cathedral."
+      },
+      {
+        "q": "What was the Taj Mahal built as?",
+        "options": ["A palace", "A temple", "A fortress", "A tomb"],
+        "answer": 3,
+        "explain": "Emperor Shah Jahan built it as a tomb for his wife Mumtaz Mahal."
+      }
+    ]
+  }
+]
