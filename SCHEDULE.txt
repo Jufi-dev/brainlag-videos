@@ -1,3 +1,4 @@
 week2 (08-14): 2026-12-08 bis 2026-12-14, 13:00 Europe/Berlin, geplant via Windsor
 week3 (15-21): 2026-12-15 bis 2026-12-21, 13:00 Europe/Berlin, freigegeben; Upload täglich 1 Video via Windsor (offene in UPLOAD_QUEUE.json, erledigte in UPLOADS.log)
 week4 (22-28): 2026-12-22 bis 2026-12-28, 13:00 Europe/Berlin, freigegeben; Upload täglich 1 Video via Windsor (offene in UPLOAD_QUEUE.json, erledigte in UPLOADS.log)
+week5 (29-35): 2026-12-29 bis 2027-01-04, 13:00 Europe/Berlin, freigegeben; Upload täglich 1 Video via Windsor (offene in UPLOAD_QUEUE.json, erledigte in UPLOADS.log)

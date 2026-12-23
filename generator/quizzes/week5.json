@@ -1,0 +1,170 @@
+[
+  {
+    "id": "29-flags",
+    "category": "Flags",
+    "questions": [
+      {
+        "q": "Which country's flag shows a red maple leaf?",
+        "options": ["Japan", "Switzerland", "Canada", "Denmark"],
+        "answer": 2,
+        "explain": "Canada's flag has a red maple leaf between two red bars."
+      },
+      {
+        "q": "How many stars are on the flag of the United States?",
+        "options": ["50", "13", "48", "52"],
+        "answer": 0,
+        "explain": "There is one star for each of the 50 states."
+      },
+      {
+        "q": "Which country has a national flag that is NOT a rectangle?",
+        "options": ["Bhutan", "Switzerland", "Qatar", "Nepal"],
+        "answer": 3,
+        "explain": "Nepal's flag is made of two stacked triangles."
+      }
+    ]
+  },
+  {
+    "id": "30-birds",
+    "category": "Birds",
+    "questions": [
+      {
+        "q": "What is the largest living bird in the world?",
+        "options": ["Emu", "Ostrich", "Albatross", "Condor"],
+        "answer": 1,
+        "explain": "Ostriches can stand about 2.7 metres tall."
+      },
+      {
+        "q": "Which bird can fly backwards?",
+        "options": ["Eagle", "Owl", "Penguin", "Hummingbird"],
+        "answer": 3,
+        "explain": "Hummingbirds can hover and even fly backwards."
+      },
+      {
+        "q": "What is a group of crows called?",
+        "options": ["A murder", "A parliament", "A pride", "A gaggle"],
+        "answer": 0,
+        "explain": "A group of crows is traditionally called a murder."
+      }
+    ]
+  },
+  {
+    "id": "31-new-years-eve",
+    "category": "New Year's Eve",
+    "questions": [
+      {
+        "q": "What drops in New York's Times Square at midnight on New Year's Eve?",
+        "options": ["A giant ball", "A star", "An apple", "A bell"],
+        "answer": 0,
+        "explain": "The famous ball drop has been a tradition since 1907."
+      },
+      {
+        "q": "Which country is the first to ring in the New Year?",
+        "options": ["Japan", "New Zealand", "Kiribati", "Australia"],
+        "answer": 2,
+        "explain": "Kiribati's Line Islands are at UTC+14, the earliest time zone."
+      },
+      {
+        "q": "What is Hogmanay?",
+        "options": ["A Swedish cake", "Scotland's New Year's Eve", "An Irish dance", "A Dutch toast"],
+        "answer": 1,
+        "explain": "Hogmanay is the Scottish word for the last day of the year."
+      }
+    ]
+  },
+  {
+    "id": "32-calendar",
+    "category": "Calendar",
+    "questions": [
+      {
+        "q": "How many days are in a leap year?",
+        "options": ["364", "365", "367", "366"],
+        "answer": 3,
+        "explain": "A leap year adds February 29, making 366 days."
+      },
+      {
+        "q": "Which month is named after Julius Caesar?",
+        "options": ["June", "July", "August", "March"],
+        "answer": 1,
+        "explain": "July honours Julius Caesar; August honours Augustus."
+      },
+      {
+        "q": "January is named after which Roman god of beginnings?",
+        "options": ["Jupiter", "Mars", "Janus", "Neptune"],
+        "answer": 2,
+        "explain": "Janus had two faces, looking to the past and the future."
+      }
+    ]
+  },
+  {
+    "id": "33-volcanoes",
+    "category": "Volcanoes",
+    "questions": [
+      {
+        "q": "What is molten rock called once it reaches Earth's surface?",
+        "options": ["Magma", "Lava", "Basalt", "Ash"],
+        "answer": 1,
+        "explain": "Underground it is magma; on the surface it is lava."
+      },
+      {
+        "q": "Which Roman city was buried by Mount Vesuvius in 79 AD?",
+        "options": ["Rome", "Venice", "Pompeii", "Athens"],
+        "answer": 2,
+        "explain": "Ash from Vesuvius buried Pompeii and preserved it."
+      },
+      {
+        "q": "What is the largest active volcano on Earth?",
+        "options": ["Mauna Loa", "Mount Etna", "Mount Fuji", "Krakatoa"],
+        "answer": 0,
+        "explain": "Hawaii's Mauna Loa is the largest active volcano on Earth."
+      }
+    ]
+  },
+  {
+    "id": "34-physics",
+    "category": "Physics",
+    "questions": [
+      {
+        "q": "Which force pulls objects toward the ground?",
+        "options": ["Gravity", "Friction", "Magnetism", "Inertia"],
+        "answer": 0,
+        "explain": "Gravity pulls everything toward Earth's center."
+      },
+      {
+        "q": "About how fast does light travel?",
+        "options": ["300 km/s", "3,000 km/s", "30,000 km/s", "300,000 km/s"],
+        "answer": 3,
+        "explain": "Light travels about 300,000 km every second."
+      },
+      {
+        "q": "Why does water boil at a lower temperature on a high mountain?",
+        "options": ["Colder air", "Lower air pressure", "Less oxygen", "Stronger sunlight"],
+        "answer": 1,
+        "explain": "Lower air pressure lets water boil at a lower temperature."
+      }
+    ]
+  },
+  {
+    "id": "35-movies",
+    "category": "Movies",
+    "questions": [
+      {
+        "q": "Which Los Angeles district is famous as the home of the US film industry?",
+        "options": ["Malibu", "Venice Beach", "Beverly Hills", "Hollywood"],
+        "answer": 3,
+        "explain": "Hollywood became the center of American filmmaking."
+      },
+      {
+        "q": "What was Disney's first full-length animated feature film?",
+        "options": ["Snow White", "Pinocchio", "Bambi", "Cinderella"],
+        "answer": 0,
+        "explain": "Snow White and the Seven Dwarfs premiered in 1937."
+      },
+      {
+        "q": "Which 1927 film was the first feature with synchronized spoken dialogue?",
+        "options": ["Metropolis", "Wings", "The Jazz Singer", "Nosferatu"],
+        "answer": 2,
+        "explain": "The Jazz Singer launched the era of talking pictures."
+      }
+    ]
+  }
+]
