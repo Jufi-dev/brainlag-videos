@@ -1,0 +1,170 @@
+[
+  {
+    "id": "36-colors",
+    "category": "Colors",
+    "questions": [
+      {
+        "q": "Which two paint colors mix to make green?",
+        "options": ["Red and blue", "Blue and yellow", "Red and yellow", "Black and white"],
+        "answer": 1,
+        "explain": "Mixing blue and yellow paint gives you green."
+      },
+      {
+        "q": "How many colors are traditionally named in a rainbow?",
+        "options": ["5", "6", "7", "8"],
+        "answer": 2,
+        "explain": "Red, orange, yellow, green, blue, indigo and violet."
+      },
+      {
+        "q": "Which color of visible light has the longest wavelength?",
+        "options": ["Violet", "Green", "Blue", "Red"],
+        "answer": 3,
+        "explain": "Red light has the longest wavelength we can see."
+      }
+    ]
+  },
+  {
+    "id": "37-epiphany",
+    "category": "Epiphany",
+    "questions": [
+      {
+        "q": "Which of these was a gift the Wise Men brought to baby Jesus?",
+        "options": ["Gold", "Silver", "Pearls", "Silk"],
+        "answer": 0,
+        "explain": "They brought gold, frankincense and myrrh."
+      },
+      {
+        "q": "Which cake is traditionally eaten in France at Epiphany?",
+        "options": ["Stollen", "Panettone", "Galette des rois", "Bûche de Noël"],
+        "answer": 2,
+        "explain": "Whoever finds the hidden charm in the galette is king for the day."
+      },
+      {
+        "q": "What are frankincense and myrrh?",
+        "options": ["Precious stones", "Ground spices", "Flower oils", "Tree resins"],
+        "answer": 3,
+        "explain": "Both are dried resins from trees in Arabia and Africa."
+      }
+    ]
+  },
+  {
+    "id": "38-deserts",
+    "category": "Deserts",
+    "questions": [
+      {
+        "q": "What is the largest hot desert in the world?",
+        "options": ["Gobi", "Kalahari", "Sahara", "Mojave"],
+        "answer": 2,
+        "explain": "The Sahara covers much of North Africa."
+      },
+      {
+        "q": "What is the largest desert of any kind on Earth?",
+        "options": ["Sahara", "Antarctic", "Arabian", "Gobi"],
+        "answer": 1,
+        "explain": "Antarctica gets so little precipitation that it counts as a desert."
+      },
+      {
+        "q": "Which is the driest non-polar desert in the world?",
+        "options": ["Atacama", "Namib", "Sonoran", "Thar"],
+        "answer": 0,
+        "explain": "Some parts of Chile's Atacama have barely ever recorded rain."
+      }
+    ]
+  },
+  {
+    "id": "39-chess",
+    "category": "Chess",
+    "questions": [
+      {
+        "q": "Which chess piece can only move diagonally?",
+        "options": ["Knight", "Rook", "King", "Bishop"],
+        "answer": 3,
+        "explain": "A bishop always stays on squares of one color."
+      },
+      {
+        "q": "How many squares are on a chessboard?",
+        "options": ["36", "49", "64", "81"],
+        "answer": 2,
+        "explain": "A chessboard has 8 rows of 8 squares."
+      },
+      {
+        "q": "Which is the only chess move where you move two of your own pieces at once?",
+        "options": ["En passant", "Castling", "Promotion", "Fork"],
+        "answer": 1,
+        "explain": "When castling, the king and a rook move in one turn."
+      }
+    ]
+  },
+  {
+    "id": "40-ancient-egypt",
+    "category": "Ancient Egypt",
+    "questions": [
+      {
+        "q": "Which river was the lifeline of ancient Egypt?",
+        "options": ["Nile", "Tigris", "Euphrates", "Jordan"],
+        "answer": 0,
+        "explain": "Its yearly floods made the land along the Nile fertile."
+      },
+      {
+        "q": "Whose almost untouched tomb was discovered in 1922?",
+        "options": ["Ramses II", "Cleopatra", "Tutankhamun", "Khufu"],
+        "answer": 2,
+        "explain": "Howard Carter found Tutankhamun's tomb full of treasures."
+      },
+      {
+        "q": "Which stone helped scholars decode Egyptian hieroglyphs?",
+        "options": ["Blarney Stone", "Rosetta Stone", "Palermo Stone", "Stone of Scone"],
+        "answer": 1,
+        "explain": "It shows the same text in hieroglyphs, Demotic and Greek."
+      }
+    ]
+  },
+  {
+    "id": "41-sharks",
+    "category": "Sharks",
+    "questions": [
+      {
+        "q": "What is the largest fish in the world?",
+        "options": ["Great white shark", "Manta ray", "Blue marlin", "Whale shark"],
+        "answer": 3,
+        "explain": "Whale sharks are huge, but they mainly eat plankton."
+      },
+      {
+        "q": "What are shark skeletons made of?",
+        "options": ["Bone", "Cartilage", "Keratin", "Chitin"],
+        "answer": 1,
+        "explain": "Sharks have no bones; their skeletons are cartilage."
+      },
+      {
+        "q": "Which shark is the longest-living animal with a backbone?",
+        "options": ["Bull shark", "Hammerhead", "Greenland shark", "Tiger shark"],
+        "answer": 2,
+        "explain": "Greenland sharks can live for centuries, maybe about 400 years."
+      }
+    ]
+  },
+  {
+    "id": "42-gems",
+    "category": "Gems",
+    "questions": [
+      {
+        "q": "What is the hardest natural mineral?",
+        "options": ["Quartz", "Topaz", "Sapphire", "Diamond"],
+        "answer": 3,
+        "explain": "Diamond scores 10, the top of the Mohs scale."
+      },
+      {
+        "q": "Which gem is formed inside oysters and other mollusks?",
+        "options": ["Pearl", "Amber", "Opal", "Jade"],
+        "answer": 0,
+        "explain": "Mollusks coat an irritant in layers of nacre to make a pearl."
+      },
+      {
+        "q": "Ruby and sapphire are both forms of which mineral?",
+        "options": ["Beryl", "Quartz", "Corundum", "Feldspar"],
+        "answer": 2,
+        "explain": "Red corundum is ruby; other colors are called sapphire."
+      }
+    ]
+  }
+]
